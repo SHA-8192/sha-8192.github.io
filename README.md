@@ -1,1 +1,1 @@
-this is a simple personal website that i made to try out some html
+this is a simple personal website that i made to make my life easier while learning coding
